@@ -1,7 +1,5 @@
 # SADC Order Management System
 
-Senior Full Stack Developer Take-Home Assessment — Amrod
-
 ## Project Structure
 
 ```
